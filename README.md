@@ -53,11 +53,12 @@
 
 <br>
 
-$\color{rgb(160,205,245)}{\textsf{O t h e r w i s e\ …\  W e l c o m e\ !}}$
-
+$\color{rgb(160,205,245)}{\textsf{otherwise\ …\  welcome\ !}}$
 </p>
+<img width="375" height="213" alt="image" src="https://github.com/user-attachments/assets/04d969c0-37b4-4bb1-9260-7e0689022457" />
 
-</details>
+<img width="500" height="281" alt="image" src="https://github.com/user-attachments/assets/67f4a0ce-330e-4f39-950d-b6802980ccc9" />
+
 
 </p>
 
@@ -79,13 +80,7 @@ $\color{rgb(160,205,245)}{\textsf{O t h e r w i s e\ …\  W e l c o m e\ !}}$
 
 <p align="center">
 
-<p align="center">
- $\color{rgb(20,40,120)}{\textit{𝑖𝑓 }}
-\color{rgb(45,90,170)}{\textit{𝘩𝘦 }}
-\color{rgb(80,150,210)}{\textit{𝘭𝘦𝘧𝘵 }}
-\color{rgb(110,210,225)}{\textit{𝘮𝘦 }}
-\color{rgb(160,205,245)}{\textit{𝑖𝑑 }}
-\color{rgb(180,240,250)}{\textit{𝑏𝑟𝑒𝑎𝑘…}}$
+
 
 </p>
 
